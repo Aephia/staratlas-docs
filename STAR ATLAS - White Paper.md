@@ -1,3 +1,16 @@
+---
+id: white-paper-2021-01-15   # stable unique id (slug)
+publication_date: 2021-01-15     # ISO date (or full ISO datetime)
+source: ATMTA
+title: "Star Atlas - White Paper"
+topics:
+  - Star Atlas
+  - assets
+  - gameplay
+  - economics
+canonical_url: "https://experience.staratlas.com/white-paper.pdf"
+---
+
 # STAR ATLAS - White Paper
 
 **Your guide to the universe!**
@@ -225,6 +238,10 @@ The lower half of the page features a detailed black and white illustration of a
 ## Combat
 Ships are outfitted with weapon turrets and missile bays. Turrets can be energy, ballistic or disruption type to target different components of enemy ships and installations. Turrets are powered by a power supply and protected by shields and a hull. When encountering another enemy ship, if scanned properly, the player can target subsystems to get an advantage in a fight. Ships can also target land and space based installations to free up competitor's claims. However, those installations can also have their own weaponry installed ready for attacks. All players can mark their stance as aggressive or passive to signal their desired combat engagements. Passive stance affords a shield and maneuverability buff to allow for escape if attacked without formal declarations.
 
+```
+The page features a large dark graphic on the left containing a white icon of a spaceship firing its weapons. At the bottom, there is a detailed black and white illustration of a spaceship firing its weapons.
+```
+
 ## Station Modular Construction
 Mining installations have adjacent installations powering and protecting their mining claim. Space stations have the same installations but with major enhancements in the form of decks. Each deck enhances the functionality of the space station and unlocks the associated features that players engage with in that local station. Decks include Commerce(for storage and trading), Shipyard(for ship manufacturing, repairs, refueling, configuration and docking), Refinery(for refining raw ore into higher tiers), Hangar(for long term storage of ships) , Retail(for crafting and selling components and advanced materials), University(for training and recruiting crew), Cargo(for storing materials and components) and Defensive(for building turrets to defend the space station and its inhabitants). Space stations with commerce decks will be required to connect to the universal marketplace to sell low tier ore and items. Cargo and refinery decks will be needed to access higher tier ore, advanced materials and components requiring physical intergalactic shipping. If stars are owned to the point of building a Dyson sphere then the owner can build a jump point. Jump points allow independent systems to have immediate travel. Jump points provide a significant time cut to intergalactic travel which leads to major boosts to economic trading lanes.
 
@@ -251,7 +268,9 @@ The guild system of Star Atlas. The Universe of Star Atlas is expansive. It is a
 
 Through the implementation of Decentralized Autonomous Corporations(DAC), entire space-cities can be constructed, and the micro-economy managed by those in charge. Careful strategic cooperation enables players to dominate regions, and the resources available therein. The POLIS token will serve a pivotal role in these cities, permitting the owners of political clout to impose taxes, fees, fines, rules, and laws on those outside the DAC wishing to gain access to these entirely independently owned cities.
 
-The lower portion of the page features a detailed black and white illustration of a vast, futuristic industrial city or spaceport on a planetary surface, with complex architectural structures and tall towers. A dark vertical banner on the left side of the page contains an icon of four interconnected cubes, symbolizing a network.
+```
+The lower portion of the page features a detailed black and white illustration of a vast, futuristic industrial city or spaceport on a planetary surface, with complex architectural structures and tall towers. A dark vertical banner on the left side of the page contains an icon of five interconnected cubes, symbolizing a network.
+```
 
 ## Economics
 Unlike most games in existence today, Star Atlas provides a unique opportunity for players to extract in-game virtual earnings into real-world income. Where many game developers opt to monopolize asset ownership and distribution through restrictions on reselling, Star Atlas fully embraces the potential of decentralized self-sovereign ownership of assets permitted through the implementation of blockchain into asset ownership and NFT marketplaces.
@@ -259,7 +278,7 @@ Unlike most games in existence today, Star Atlas provides a unique opportunity f
 The ethos of the Star Atlas development team is to encourage the monetization of time spent in this virtual world, and emphasize the ability for this monetization to transcend the metaverse to the real world. Digital assets owned always belong to the holder, and crypto assets earned can be converted into fiat currencies friction-free. We believe this is the model for the future of gaming.
 
 ```
-The bottom of the page features a detailed line-art drawing of a large, complex spacecraft or space station with various modules, antennas, and a flag. On the left, a dark vertical shape contains a stylized 'A' logo surrounded by star-like dots.
+The bottom of the page features a detailed line-art drawing of a large, complex spacecraft with various modules, antennas, and a flag. On the left, a dark vertical shape contains a stylized 'A' logo surrounded by star-like dots.
 ```
 
 # 06 — Star Atlas Economics
@@ -276,14 +295,14 @@ A fraction of the game currency will be available through various stages of the 
 
 ### ATLAS Distribution
 
-**UNIVERSAL CURRENCY ISSUANCE \***
-
 **IN-GAME CURRENCY**
 ATLAS CURRENCY WILL SERVE AS THE NATIVE IN-GAME CURRENCY WITHIN STAR ATLAS.
 
+#### UNIVERSAL CURRENCY ISSUANCE[^1]
+
 **LEGEND**
 
-80%+\*\* of ATLAS, as well as all future inflation (see below) will be rewarded to players for activities in the game. Subject to rebalancing based on live economic analysis during gameplay testing, examples of financial incentives for activities, as a ratio of total distribution flows, follow:
+80%+[^2] of ATLAS, as well as all future inflation (see below) will be rewarded to players for activities in the game. Subject to rebalancing based on live economic analysis during gameplay testing, examples of financial incentives for activities, as a ratio of total distribution flows, follow:
 
 | Distribution Category | Percentage | Label |
 | --- | --- | --- |
@@ -291,16 +310,18 @@ ATLAS CURRENCY WILL SERVE AS THE NATIVE IN-GAME CURRENCY WITHIN STAR ATLAS.
 | \- Friends, Family, and Seed | 10% |  |
 | \- GAO Phase 1 | 5% |  |
 | \- GAO Phase 2 | 5% |  |
-| In-game Activity Rewards (80%+\*\*) | 80% |  |
+| In-game Activity Rewards (80%+[^2]) | 80% |  |
 | \- Mining Stations | 45% | B |
 | \- MM and Trade | 20% | C |
 | \- PVE Missions | 20% | D |
 | \- Resource Gathering | 15% | E |
-\*\* All future inflation will accrue to in-game activity rewards.
 
 **GAME DEVELOPERS RETAIN 0% STAKE IN ISSUED ASSETS**
 
-### Inflation Curve
+[^1]: Proposed
+[^2]: All future inflation will accrue to in-game activity rewards.
+
+#### Inflation Curve
 
 | Year | Percent of Undistributed ATLAS | Label |
 | --- | --- | --- |
@@ -310,7 +331,6 @@ ATLAS CURRENCY WILL SERVE AS THE NATIVE IN-GAME CURRENCY WITHIN STAR ATLAS.
 | Year 4 | 12% | I |
 | Year 5 | 9% | J |
 | Year 6+ (into perpetuity) | 4% inflation | K |
-\* PROPOSED
 
 > The undistributed balance of ATLAS at game inception (80%) will provide incentives to early adopters as a network subsidy over the course of five years. Following the subsidy period, a standard inflation rate of 4% per annum into perpetuity will be implemented as a necessity for long term viability of gameplay incentives.
 
@@ -381,7 +401,7 @@ Players will engage with defi instruments (i.e. smart contracts) throughout the 
 
 Net revenues from NFT asset sales will be contributed to an ATLAS:USDC AMM pool as a Universal LP. These funds will be accessible to any player with the desire to sell in-game generated currency back for alternative digital assets. Within this pool, Atlas Co. is a buyer of last resort, willing to purchase ALL remaining ATLAS units at a price equal to USDT deposited in the pool divided by the total number of ATLAS units in circulation.
 
-### Example ONLY
+### Example **ONLY**
 
 | Metric | Value |
 | --- | --- |
@@ -422,10 +442,11 @@ IN-GAME REVENUE | 1 - 5 | Perpetuity |
 Part of the longer term vision of Star Atlas is to enable player created content generation to be added to the game. This content can be delivered in a variety of forms. One such vision is to include externally created assets or skins to be made available for sale on the marketplace. A perhaps more unique version of content creation includes the ability to sell efficiency algorithms on the marketplace, providing buyers with an advantage in terms of mining yields, trading yields, and even automation of equipment. In time the ability will exist to permit access to entire adjunct universes created by external teams, and alternative blockchain protocols.
 
 ```
-A black and white line art illustration depicts a large, complex industrial structure or spacecraft landed on a rugged, cratered planetary surface. The scene suggests a mining or research outpost in a desolate, extraterrestrial environment.
+A black and white line art illustration depicts a large spacecraft flying over a rugged, cratered planetary surface. The scene suggests a mining or research outpost in a desolate, extraterrestrial environment.
 ```
 
 ## Star Atlas Tokenomics and Value Matrix
+
 
 ```mermaid
 graph TD
@@ -639,26 +660,28 @@ The lower half of the page features a large, detailed line-art illustration of a
 | MyCryptoHeroes | $5,000,000 |
 | Gods Unchained | $4,000,000 |
 
-Source: https://nonfungible.com/market/history
+*Source: https://nonfungible.com/market/history*
 
 ## DeFi Market
-> **"...Statistics show that the decentralized finance (DeFi) economy has grown massively this year as the total value locked (TVL) in defi recently surpassed $4 billion. Between dex platforms, derivatives, stablecoins, lending, and non-fungible asset creation the second quarter of 2020 has propelled the Ethereum network to new heights..."**
+> "...Statistics show that the decentralized finance (DeFi) economy has grown massively this year as the total value locked (TVL) in defi recently surpassed $4 billion. Between dex platforms, derivatives, stablecoins, lending, and non-fungible asset creation the second quarter of 2020 has propelled the Ethereum network to new heights..."
 > 
-> **— Bitcoin.com**
+> — Bitcoin.com
 
 ## Online Gambling Market
-> **"...Bitcoins are also increasingly being used as currency in online gambling businesses due to the advantages offered by cryptocurrency over normal currency..."**
+> "...Bitcoins are also increasingly being used as currency in online gambling businesses due to the advantages offered by cryptocurrency over normal currency..."
 > 
-> **"...The global online gambling market is expected to grow from $58.9 billion in 2019 and to $66.7 billion in 2020 at a growth rate of 13.2%. The growth is mainly attributed to COVID 19, due to which populations are confined to home during the lockdown and have free time to participate in several free and paid leisure activities including online gambling. The market is then expected to reach $92.9 billion in 2023 at CAGR of 11.64%..."**
+> "...The global online gambling market is expected to grow from $58.9 billion in 2019 and to $66.7 billion in 2020 at a growth rate of 13.2%. The growth is mainly attributed to COVID 19, due to which populations are confined to home during the lockdown and have free time to participate in several free and paid leisure activities including online gambling. The market is then expected to reach $92.9 billion in 2023 at CAGR of 11.64%..."
 > 
-> **— Business Wire**
+> — Business Wire
 
 ```
-The bottom of the page features a black and white line art illustration of a large, industrial salvage vehicle or cargo transport traversing a barren, rocky planetary surface. The vehicle is loaded with a massive, organized stack of rectangular cargo containers. On the side of the vehicle's chassis, a logo reads "SW" with "SALVAGE WARS" printed below it.
+The bottom of the page features a black and white line art illustration of a large, industrial cargo transport traversing a barren, rocky planetary surface. The vehicle is loaded with a massive, organized stack of rectangular cargo containers. On the side of the vehicle's chassis, a logo reads "SW" with "SALVAGE WARS" printed below it.
 ```
 
 ## Genre Competitive Analysis
+
 ### Highest Profile Star Atlas Competitors
+
 | Feature | Dissolution | MoonCryptopolis | Beyond The Void | Star Citizen | Elite Dangerous | No Man's Sky | Stellaris | Starbound | Endless Space 2 | Star Conflict | Everspace 2 | Infinity Battlescape | EVE Online | STAR ATLAS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BLOCKCHAIN | FEATURED | FEATURED | FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | FEATURED |
@@ -705,11 +728,8 @@ ALGORITHMIC |
 | MARKETPLACE | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | SEMI-FEATURED | FEATURED |
 | ORGANIZATIONS | NOT FEATURED | NOT FEATURED | NOT FEATURED | FEATURED | FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | NOT FEATURED | SEMI-FEATURED | FEATURED | FEATURED |
 
-* NOT FEATURED
-* SEMI-FEATURED
-* FEATURED
-
 # 08 — Tools
+
 ## Solana
 As blockchain technology continues to evolve towards greater capabilities, innovative development possibilities emerge. With the release of Star Atlas, all in-game assets will be delivered to the player as direct-owned non-fungible digital tokens. Players will possess complete control of their purchased assets. Currently, Solana is capable of processing 50,000 transactions per second, at 400ms average block times, an industry leading protocol. To complement this speed, Solana additionally delivers an expansive and robust development toolset, which the Star Atlas development team will leverage to build the metaverse. Such performance at the blockchain layer enables a future in which all game logic can be computed on a suite of on-chain smart applications. Our vision at Star Atlas is to deliver a purely blockchain-driven universe that will change the gaming industry forever.
 
@@ -722,14 +742,18 @@ Stardust operates at a very important layer. They introduce optimized ways to de
 ## Unreal Engine 5
 
 Next-generation real-time graphics technology include: Nanite for cinema quality models, Lumen for real-time global illumination, the Chaos physics engine, and the Niagara particles system.
-* **Nanite**
-  With the release of Nanite technology via Unreal Engine 5 in 2021, traditional asset authoring pipelines become optimized and the visual quality is dramatically improved. Nanite allows limitless polygon counts for select objects. Without real-time polygon budget constraints, Star Atlas' visual fidelity rivals pre-rendered computer generated imagery.
-* **Lumen**
-  Lumen will allow far more believable and dynamic environments as the lighting doesn't require faked enhancements with manually placed lighting.
-* **Chaos**
-  Chaos gives the game an optimized physics template for destructible meshes and believable vehicle rigs.
-* **Niagara**
-  Niagara enhances traditional particle systems with fully exposed blueprinting for the artists and easily implements high level shading language(HLSL).
+
+### Nanite
+With the release of Nanite technology via Unreal Engine 5 in 2021, traditional asset authoring pipelines become optimized and the visual quality is dramatically improved. Nanite allows limitless polygon counts for select objects. Without real-time polygon budget constraints, Star Atlas' visual fidelity rivals pre-rendered computer generated imagery.
+
+### Lumen
+Lumen will allow far more believable and dynamic environments as the lighting doesn't require faked enhancements with manually placed lighting.
+
+### Chaos
+Chaos gives the game an optimized physics template for destructible meshes and believable vehicle rigs.
+
+### Niagara
+Niagara enhances traditional particle systems with fully exposed blueprinting for the artists and easily implements high level shading language(HLSL).
 
 ```
 The right side and bottom of the page feature a large, stylized graphic showing a detailed, ancient-looking stone structure carved into a desert cliffside, framed by diagonal black bars. This image serves as an example of the high-fidelity environments possible with the mentioned technologies.
@@ -738,42 +762,44 @@ The right side and bottom of the page feature a large, stylized graphic showing 
 # 09 — Post-Live Growth
 
 ## Long Term Vision
-* ### Additional Universe Zones with Additional Blockchains
-  While we fully embrace the potential of Solana and Serum to deliver a seamless, enjoyable gaming experience, our vision for the future includes the ability to expand the metaverse both geographically, and cross protocol. To that end, later versions will permit players to explore newly emerging regions of space, and store assets on various chains, all while connected in a unified game experience.
 
-* ### Player Created Content
-  Using Modkit or Steam Workshop integrations with Unreal Engine, players can author their own content to be compatible with Star Atlas' content format. Assigning this content to NFT values that the author owns transfers their content to physically represented asset data on the blockchain. A perhaps more unique version of content creation includes the ability to sell efficiency algorithms on the marketplace, providing buyers with an advantage in terms of mining yields, trading yields, and even automation of equipment. In time the ability will exist to permit access to entire adjunct universes created by external teams, and alternative blockchain protocols.
+### Additional Universe Zones with Additional Blockchains
+While we fully embrace the potential of Solana and Serum to deliver a seamless, enjoyable gaming experience, our vision for the future includes the ability to expand the metaverse both geographically, and cross protocol. To that end, later versions will permit players to explore newly emerging regions of space, and store assets on various chains, all while connected in a unified game experience.
 
-* ### Actual Universe Discovery
-  A forward-looking use case of the mining power of Star Atlas' blockchain would be to provide a gamer's computer processing power for initiatives similar to SkyHub.org in the search for UFOs. This can be turned towards the distant universe where exploration in the game can be converted to real-world exploration of the universe by powering the processing of data leading to actual discoveries.
+### Player Created Content
+Using Modkit or Steam Workshop integrations with Unreal Engine, players can author their own content to be compatible with Star Atlas' content format. Assigning this content to NFT values that the author owns transfers their content to physically represented asset data on the blockchain. A perhaps more unique version of content creation includes the ability to sell efficiency algorithms on the marketplace, providing buyers with an advantage in terms of mining yields, trading yields, and even automation of equipment. In time the ability will exist to permit access to entire adjunct universes created by external teams, and alternative blockchain protocols.
+
+### Actual Universe Discovery
+A forward-looking use case of the mining power of Star Atlas' blockchain would be to provide a gamer's computer processing power for initiatives similar to SkyHub.org in the search for UFOs. This can be turned towards the distant universe where exploration in the game can be converted to real-world exploration of the universe by powering the processing of data leading to actual discoveries.
 
 # 10 — Conclusion
+
 Star Atlas is an ideal product to emerge from the confluence of state of the art blockchain, real-time graphics, multiplayer video game, and decentralized financial technologies. Basing the Star Atlas universe in a Grand Strategy multiplayer genre creates engaging, long-term gameplay as factions battle it out in a universal spacescape under a constant state of flux. Players stake assets with real-world value to grow their in-game corporate empires, discover unique and distant alien worlds, battle in high stakes combat, and shape the game's features and future with earned political influence. Star Atlas' cinema-quality graphical technology utilizing Unreal Engine 5 is beginning at a state that no other competitors in this space have yet had the luxury to adopt. To bring all these enabling technologies together presents a unique opportunity for the future of finance, video games, entertainment, real-world professions and blockchain where people can make money and have a lot of fun doing it. All in the familiar frontier of outer space, where exploration is both terrifyingly cold and simultaneously full of unrelenting optimism.
 
 # 11 — Reference
 
-01 Wormhole — Solana/Ethereum Bridge
+01 - Wormhole — Solana/Ethereum Bridge
 https://medium.com/solana-labs/wormhole-solana-ethereum-bridge-d5502e944acb
 
-02 Polis
+02 - Polis
 https://en.wikipedia.org/wiki/Polis
 
-03 Unreal Engine 5 And Nanite Virtualized Geometry — What Does It Mean For Content Creators?
+03 - Unreal Engine 5 And Nanite Virtualized Geometry — What Does It Mean For Content Creators?
 https://medium.com/xrlo-extended-reality-lowdown/unreal-engine-5-and-nanite-virtualized-geometry-what-does-it-mean-for-content-creators-b4106accd306
 
-04 Global Online Gambling Market 2020-2024 | Rising Popularity of the Freemium Model to Boost Market Growth | Technavio
+04 - Global Online Gambling Market 2020-2024 | Rising Popularity of the Freemium Model to Boost Market Growth | Technavio
 https://www.businesswire.com/news/home/20200319005258/en/Global-Online-Gambling-Market-2020-2024-Rising-Popularity-of-the-Freemium-Model-to-Boost-Market-Growth-Technavio
 
-05 'DeFi' movement promises high interest but high risk
+05 - 'DeFi' movement promises high interest but high risk
 https://www.ft.com/content/16db565a-25a1-11ea-9305-4234e74b0ef3
 
-06 Global Online Gambling Market Forecast to Increase Significantly Due to COVID-19 Lockdown, Reaching $92.9 billion in 2023 at CAGR of 11.64%
+06 - Global Online Gambling Market Forecast to Increase Significantly Due to COVID-19 Lockdown, Reaching $92.9 billion in 2023 at CAGR of 11.64%
 https://www.businesswire.com/news/home/20200515005422/en/Global-Online-Gambling-Market-Forecast-to-Increase-Significantly-Due-to-COVID-19-Lockdown-Reaching-92.9-billion-in-2023-at-CAGR-of-11.64.---ResearchAndMarkets.com
 
-07 Total Value Locked in Defi Surpasses $4 Billion, ETH Up Over 70% Last 30-Days
+07 - Total Value Locked in Defi Surpasses $4 Billion, ETH Up Over 70% Last 30-Days
 https://news.bitcoin.com/total-value-locked-in-defi-surpasses-4-billion-eth-up-over-70-last-30-days/
 
-08 Star Atlas: Your Interstellar Adventure Awaits
+08 - Star Atlas: Your Interstellar Adventure Awaits
 https://staratlas.com
 
 ## Disclaimer

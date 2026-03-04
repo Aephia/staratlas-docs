@@ -1,16 +1,15 @@
 ---
-id: atlasbase-weekly-2026-02-13   # stable unique id (slug)
-publication_date: 2021-01-21     # ISO date (or full ISO datetime)
-canonical_url: ""
-summary: ""
+id: economics-paper-2021-08-19   # stable unique id (slug)
+publication_date: 2021-08-19     # ISO date (or full ISO datetime)
 source: ATMTA
 title: "Star Atlas - Economics Paper"
 topics:
   - economy
   - governance
+canonical_url: "https://experience.staratlas.com/assets/pdfs/economics-paper.pdf"
 ---
 
-# STAR ATLAS
+# STAR ATLAS - Economics Paper
 
 **Objectives, Conditions, Balancing Mechanisms**
 
@@ -386,14 +385,16 @@ The emission pool will be injected directly into the POLIS rewards pools via a s
 
 #### POLIS in circulation
 
-> The following chart displays the projected POLIS token circulation from January 1, 2022, to October 1, 2029. The stacked bar chart represents the cumulative total of various allocation categories (measured in Millions on the left axis), while the black line represents the Rewards unlock curve (measured in Thousands on the right axis).
->
-> **Chart Data Trends:**
-> *   **Private Token Sales, Public Pre-Sale, and Public Token Sales:** These categories show a rapid initial growth phase from early 2022 through late 2023, after which they reach a plateau and remain constant through 2029.
-> *   **Listings/liquidity pools:** This category shows a steady initial increase and then remains at a fixed level from approximately 2024 onwards.
-> *   **Team:** This allocation begins unlocking in late 2022/early 2023 and grows steadily until reaching its full allocation around late 2024, remaining constant thereafter.
-> *   **Rewards pool:** This is the only category that continues to grow throughout the entire 8-year period, representing the ongoing emission of tokens.
-> *   **Rewards unlock curve (black line):** This curve starts at approximately 1.75M on the right axis in early 2022 and follows a downward sloping trajectory, ending near 1M by October 2029.
+```
+The following chart displays the projected POLIS token circulation from January 1, 2022, to October 1, 2029. The stacked bar chart represents the cumulative total of various allocation categories (measured in Millions on the left axis), while the black line represents the Rewards unlock curve (measured in Thousands on the right axis).
+
+**Chart Data Trends:**
+*   **Private Token Sales, Public Pre-Sale, and Public Token Sales:** These categories show a rapid initial growth phase from early 2022 through late 2023, after which they reach a plateau and remain constant through 2029.
+*   **Listings/liquidity pools:** This category shows a steady initial increase and then remains at a fixed level from approximately 2024 onwards.
+*   **Team:** This allocation begins unlocking in late 2022/early 2023 and grows steadily until reaching its full allocation around late 2024, remaining constant thereafter.
+*   **Rewards pool:** This is the only category that continues to grow throughout the entire 8-year period, representing the ongoing emission of tokens.
+*   **Rewards unlock curve (black line):** This curve starts at approximately 1.75M on the right axis in early 2022 and follows a downward sloping trajectory, ending near 1M by October 2029.
+```
 
 | Date | Total Circulation (Estimated M - Left Axis) | Rewards unlock curve (Estimated K - Right Axis) |
 | --- | --- | --- |
@@ -486,10 +487,10 @@ graph TD
 
 #### The monetary policy of ATLAS will follow a route with three distinct phases
 
-* **Discretionary (central bank).** The development team adjusts the emission rates directly, using the developer's DAO votes (as outlined in the DAO section) to modify the multipliers on in-game rewards of each type.
+*   **Discretionary (central bank).** The development team adjusts the emission rates directly, using the developer's DAO votes (as outlined in the DAO section) to modify the multipliers on in-game rewards of each type.
     The target is to make the game accessible and optimal for growth of the user base, while providing a reasonable revenue for the POLIS holders.
-* **Discretionary (decentralized governance).** The emission rates are still based on modifying the reward multipliers, but the developers' votes are phased out, and the DAO takes control.
-* **Parametric (decentralized governance).** The system is replaced with an algorithmic stabilization model that considers macroeconomic metrics and external token markets. This was done to set targets for the monetary mass, as well as to adjust rewards and burning accordingly. The model has to be enabled by a supermajority DAO vote, which will be parametric after deployment, with DAO being able to modify its KPIs.
+*   **Discretionary (decentralized governance).** The emission rates are still based on modifying the reward multipliers, but the developers' votes are phased out, and the DAO takes control.
+*   **Parametric (decentralized governance).** The system is replaced with an algorithmic stabilization model that considers macroeconomic metrics and external token markets. This was done to set targets for the monetary mass, as well as to adjust rewards and burning accordingly. The model has to be enabled by a supermajority DAO vote, which will be parametric after deployment, with DAO being able to modify its KPIs.
 
 The distribution pool will be injected into the ATLAS Recirculation Fund (covered below) via a smooth curve over 8 years, dropping the entire rewards pool over this time—unless the DAO rules otherwise. The vision for the DAO interventions is that the organization will set semiannual targets based on the observed economic metrics which will adjust the drop schedule accordingly.
 
